@@ -1,1 +1,23 @@
-{"entities":[],"relations":[]}
+{"type":"entity","name":"SANCTIONS_Game_Project","entityType":"project","observations":["Game: SANCTIONS! - Geopolitical PvP Simulator based on Angry Dictators V7 prototype","Genre: PvP Physics Destruction + Tower Building + Card Strategy","Core loop: Build Phase (30s) -> Attack Phase (45s) -> Diplomacy Phase (15s)","GDD document saved to: Игра Angry dictators/SANCTIONS_GDD_v1.docx","Prototype: angry_dictators_v7.html with Matter.js physics, 8 characters, 10 levels","Target: 500K DAU month 12, F2P with Battle Pass + cosmetic skins"]}
+{"type":"entity","name":"CrewAI_SANCTIONS_Crew","entityType":"ai_crew","observations":["Crew ID: sc01 on Mac Mini 100.124.213.79","Crew name: SANCTIONS! Game Dev Crew","Process: hierarchical, Manager: Game Director (sa01)","LLM: anthropic/claude-sonnet-4-6","10 agents (sa01-sa10), 10 tasks (st01-st10)","CrewAI Studio Web UI: http://100.124.213.79:8501"]}
+{"type":"entity","name":"Agent_Game_Director","entityType":"ai_agent","observations":["ID: sa01, Role: Lead Game Designer, Delegation: true, Manager of crew"]}
+{"type":"entity","name":"Agent_Monetization_Architect","entityType":"ai_agent","observations":["ID: sa02, Role: F2P Economy Designer, Task: economy design, Battle Pass, ARPDAU"]}
+{"type":"entity","name":"Agent_Physics_Engine_Lead","entityType":"ai_agent","observations":["ID: sa03, Role: Matter.js/Canvas2D dev, Task: refactor V7 to PvP engine"]}
+{"type":"entity","name":"Agent_Backend_Architect","entityType":"ai_agent","observations":["ID: sa04, Role: Server architect, Task: auth/payments/PvP/matchmaking backend"]}
+{"type":"entity","name":"Agent_UX_UI_Designer","entityType":"ai_agent","observations":["ID: sa05, Role: Mobile-first UI/UX, Task: Dark Cartoon aesthetic, 15+ screens"]}
+{"type":"entity","name":"Agent_Political_Satire_Writer","entityType":"ai_agent","observations":["ID: sa06, Role: Creative Writer, Task: character quotes, campaign, cards RU+EN"]}
+{"type":"entity","name":"Agent_Crypto_Payments_Engineer","entityType":"ai_agent","observations":["ID: sa07, Role: Blockchain payments, Task: TON Connect, Stripe, Apple/Google IAP"]}
+{"type":"entity","name":"Agent_Growth_Marketing","entityType":"ai_agent","observations":["ID: sa08, Role: UA/Growth, Task: GTM strategy, 500K DAU, influencers, viral"]}
+{"type":"entity","name":"Agent_Balance_Analytics","entityType":"ai_agent","observations":["ID: sa09, Role: Balance/Analytics, Task: character stats, ELO, ClickHouse, Monte Carlo"]}
+{"type":"entity","name":"Agent_Legal_Compliance","entityType":"ai_agent","observations":["ID: sa10, Role: Legal advisor, Task: parody protection, GDPR, App Store, geo-fencing"]}
+{"type":"relation","from":"CrewAI_SANCTIONS_Crew","to":"SANCTIONS_Game_Project","relationType":"develops"}
+{"type":"relation","from":"Agent_Game_Director","to":"CrewAI_SANCTIONS_Crew","relationType":"manages"}
+{"type":"relation","from":"Agent_Monetization_Architect","to":"CrewAI_SANCTIONS_Crew","relationType":"member_of"}
+{"type":"relation","from":"Agent_Physics_Engine_Lead","to":"CrewAI_SANCTIONS_Crew","relationType":"member_of"}
+{"type":"relation","from":"Agent_Backend_Architect","to":"CrewAI_SANCTIONS_Crew","relationType":"member_of"}
+{"type":"relation","from":"Agent_UX_UI_Designer","to":"CrewAI_SANCTIONS_Crew","relationType":"member_of"}
+{"type":"relation","from":"Agent_Political_Satire_Writer","to":"CrewAI_SANCTIONS_Crew","relationType":"member_of"}
+{"type":"relation","from":"Agent_Crypto_Payments_Engineer","to":"CrewAI_SANCTIONS_Crew","relationType":"member_of"}
+{"type":"relation","from":"Agent_Growth_Marketing","to":"CrewAI_SANCTIONS_Crew","relationType":"member_of"}
+{"type":"relation","from":"Agent_Balance_Analytics","to":"CrewAI_SANCTIONS_Crew","relationType":"member_of"}
+{"type":"relation","from":"Agent_Legal_Compliance","to":"CrewAI_SANCTIONS_Crew","relationType":"member_of"}
